@@ -237,7 +237,6 @@ This project is licensed under the **MIT License** — see `LICENSE`.
 **Riya Mishra** — Frontend Developer
 
 * Email: [mriya0619@gmail.com](mailto:mriya0619@gmail.com)
-* Phone: +91 9979720864
 * LinkedIn: [https://linkedin.com/in/Riya-Mishra06](https://linkedin.com/in/Riya-Mishra06)
 * GitHub: [https://github.com/riya-mishra06](https://github.com/riya-mishra06)
 
